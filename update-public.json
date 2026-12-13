@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.9: Foxlink Terminal now talks to the root daemon directly and shows a live badge proving your commands run as root. If the daemon cannot answer, the Terminal refuses and says why instead of silently running as shell. Fixed the Foxlink tools layout so every tab and quick command fits the screen. Improved the built-in rooting guide with clearer steps, the bootloader-versus-root explanation, and new safety checks.",
+  "notes": "1.1.10: The Riddlebook arrives on the Modules tab — riddle packs delivered from the Sovereign feed, with a graceful placeholder when a set's pages aren't written yet. Plus under-the-hood stability work.",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.9/Sovereign-1.1.9-public.apk",
-  "versionCode": 39,
-  "versionName": "1.1.9"
+  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.10/Sovereign-1.1.10-public.apk",
+  "versionCode": 40,
+  "versionName": "1.1.10"
 }
