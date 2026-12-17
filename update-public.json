@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.10: The Riddlebook arrives on the Modules tab — riddle packs delivered from the Sovereign feed, with a graceful placeholder when a set's pages aren't written yet. Plus under-the-hood stability work.",
+  "notes": "1.1.11: test",
   "page": "https://github.com/biohazard12/sovereign-releases",
-  "url": "https://github.com/biohazard12/sovereign-releases/releases/download/v1.1.10/Sovereign-1.1.10-public.apk",
-  "versionCode": 40,
-  "versionName": "1.1.10"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.11/Sovereign-1.1.11-public.apk",
+  "versionCode": 42,
+  "versionName": "1.1.11"
 }
