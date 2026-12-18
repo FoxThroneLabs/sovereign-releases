@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.12: Sovereign can now root your phone with its own built-in engine - patch your boot image right in the app, no separate Magisk app needed.",
+  "notes": "1.1.11: test",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.12/Sovereign-1.1.12-public.apk",
-  "versionCode": 43,
-  "versionName": "1.1.12"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.11/Sovereign-1.1.11-public.apk",
+  "versionCode": 42,
+  "versionName": "1.1.11"
 }
