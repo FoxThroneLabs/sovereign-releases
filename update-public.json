@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.11: test",
+  "notes": "1.1.13: Easter egg hunt is now live in the app: 15 hidden doors to find, with progress and a leaderboard name in the Events tab. New App List in the Throne tab to grant or deny root for any installed app. Plus fixes and polish.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.11/Sovereign-1.1.11-public.apk",
-  "versionCode": 42,
-  "versionName": "1.1.11"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.13/Sovereign-1.1.13-public.apk",
+  "versionCode": 44,
+  "versionName": "1.1.13"
 }
