@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.16: Root now works on custom ROMs, not just stock - Sovereign reliably finds the root service after you patch and flash. Vault: biometric unlock is now hardware-backed (StrongBox), plus a new Security Keys section to store recovery codes for your physical keys.",
+  "notes": "1.1.17: Removed the kernel-patch (APatch) method - the ramdisk (Magisk-engine) method is now the single, supported root path. Includes the cross-ROM root fix and Vault updates from 1.1.16.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.16/Sovereign-1.1.16-public.apk",
-  "versionCode": 47,
-  "versionName": "1.1.16"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.17/Sovereign-1.1.17-public.apk",
+  "versionCode": 48,
+  "versionName": "1.1.17"
 }
