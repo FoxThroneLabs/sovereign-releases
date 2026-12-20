@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.13: Easter egg hunt is now live in the app: 15 hidden doors to find, with progress and a leaderboard name in the Events tab. New App List in the Throne tab to grant or deny root for any installed app. Plus fixes and polish.",
+  "notes": "1.1.14: Add a kernel-patch (APatch) root method alongside the ramdisk method. New method picker on the Patch Boot Image screen: Boot image (ramdisk, recommended) or Kernel patch (APatch, advanced). Bundles the KernelPatch 0.14.0 engine (kptools + kpimg). Root key is auto-managed, no SuperKey step.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.13/Sovereign-1.1.13-public.apk",
-  "versionCode": 44,
-  "versionName": "1.1.13"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.14/Sovereign-1.1.14-public.apk",
+  "versionCode": 45,
+  "versionName": "1.1.14"
 }
