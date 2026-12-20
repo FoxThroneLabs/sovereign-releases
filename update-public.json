@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.14: Add a kernel-patch (APatch) root method alongside the ramdisk method. New method picker on the Patch Boot Image screen: Boot image (ramdisk, recommended) or Kernel patch (APatch, advanced). Bundles the KernelPatch 0.14.0 engine (kptools + kpimg). Root key is auto-managed, no SuperKey step.",
+  "notes": "1.1.15: Fix the in-app updater: it now always checks the public channel in the correct releases repo, so it no longer sticks on the old beta line. Includes the kernel-patch (APatch) method from 1.1.14.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.14/Sovereign-1.1.14-public.apk",
-  "versionCode": 45,
-  "versionName": "1.1.14"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.15/Sovereign-1.1.15-public.apk",
+  "versionCode": 46,
+  "versionName": "1.1.15"
 }
