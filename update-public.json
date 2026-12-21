@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.18: Advanced-action safety: Root Profiles 'Apply' (which mass-revokes grants) and Patch Boot Image now ask for a confirmation before they run, so a destructive root action is no longer a single accidental tap.",
+  "notes": "1.1.19: In-app updater: after you allow 'install unknown apps', the update now installs automatically instead of waiting for a second tap, so updating from inside the app completes on its own.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.18/Sovereign-1.1.18-public.apk",
-  "versionCode": 49,
-  "versionName": "1.1.18"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.19/Sovereign-1.1.19-public.apk",
+  "versionCode": 50,
+  "versionName": "1.1.19"
 }
