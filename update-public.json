@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.22: GPU Tuning now works on Pixel/Tensor (Mali) devices; community wallpaper gallery fixed; License shown as GPL-3.0.",
+  "notes": "1.1.23: Experimental Power menu setup card in the Throne (LSPosed route; items land once proven).",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.22/Sovereign-1.1.22-public.apk",
-  "versionCode": 53,
-  "versionName": "1.1.22"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.23/Sovereign-1.1.23-public.apk",
+  "versionCode": 54,
+  "versionName": "1.1.23"
 }
