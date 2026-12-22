@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.20: Fixes root on Magisk-rooted phones: the app now recognizes Magisk as the root provider, and the Throne grant tools (grant list, request history, ledger) plus denylist and Zygisk controls work again.",
+  "notes": "1.1.21: Adds a Magisk module engine: installing modules now works on Magisk-rooted phones (Install from storage, catalog installs, and updates) instead of failing with Incomplete Magisk install.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.20/Sovereign-1.1.20-public.apk",
-  "versionCode": 51,
-  "versionName": "1.1.20"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.21/Sovereign-1.1.21-public.apk",
+  "versionCode": 52,
+  "versionName": "1.1.21"
 }
