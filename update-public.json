@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.21: Adds a Magisk module engine: installing modules now works on Magisk-rooted phones (Install from storage, catalog installs, and updates) instead of failing with Incomplete Magisk install.",
+  "notes": "1.1.22: GPU Tuning now works on Pixel/Tensor (Mali) devices; community wallpaper gallery fixed; License shown as GPL-3.0.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.21/Sovereign-1.1.21-public.apk",
-  "versionCode": 52,
-  "versionName": "1.1.21"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.22/Sovereign-1.1.22-public.apk",
+  "versionCode": 53,
+  "versionName": "1.1.22"
 }
