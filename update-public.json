@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.23: Experimental Power menu setup card in the Throne (LSPosed route; items land once proven).",
+  "notes": "1.1.24: Full-system backup and restore. Snapshot every app with its data, plus internal storage, system settings and your home screen layout, to any folder or USB drive, then restore it on a new phone or ROM. Optional extras: Wi-Fi networks, text messages, app permissions and Magisk setup. With root, restores install silently with no per-app prompts.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.23/Sovereign-1.1.23-public.apk",
-  "versionCode": 54,
-  "versionName": "1.1.23"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.24/Sovereign-1.1.24-public.apk",
+  "versionCode": 56,
+  "versionName": "1.1.24"
 }
