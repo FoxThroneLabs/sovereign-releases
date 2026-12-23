@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.29: Spanish translation long-tail: interpolated status lines, labels, nav and dialog text, and toasts across Vault, Toolbox, StockLane, modules and more are now translated.",
+  "notes": "1.1.30: Spanish localization of home-screen status values: root state, SELinux, Zygisk, Foxlink/Spirit status, battery and quick-toggle labels now translate.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.29/Sovereign-1.1.29-public.apk",
-  "versionCode": 61,
-  "versionName": "1.1.29"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.30/Sovereign-1.1.30-public.apk",
+  "versionCode": 62,
+  "versionName": "1.1.30"
 }
