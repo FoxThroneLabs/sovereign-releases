@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.27: Sovereign now speaks more than one language. Full English and Spanish translations plus an in-app language picker in Settings. More languages are on the way.",
+  "notes": "1.1.28: More of Sovereign is now in Spanish: the navigation bar, card titles, status labels and key confirmation dialogs are translated. Switch languages in Settings.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.27/Sovereign-1.1.27-public.apk",
-  "versionCode": 59,
-  "versionName": "1.1.27"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.28/Sovereign-1.1.28-public.apk",
+  "versionCode": 60,
+  "versionName": "1.1.28"
 }
