@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.26: Patch Boot Image now refuses to patch a boot image that is for the wrong device or isn't a valid boot image - the Patch button greys out with the reason, so you can't accidentally build a file that could brick your phone.",
+  "notes": "1.1.27: Sovereign now speaks more than one language. Full English and Spanish translations plus an in-app language picker in Settings. More languages are on the way.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.26/Sovereign-1.1.26-public.apk",
-  "versionCode": 58,
-  "versionName": "1.1.26"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.27/Sovereign-1.1.27-public.apk",
+  "versionCode": 59,
+  "versionName": "1.1.27"
 }
