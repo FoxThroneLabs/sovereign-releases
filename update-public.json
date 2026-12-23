@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.28: More of Sovereign is now in Spanish: the navigation bar, card titles, status labels and key confirmation dialogs are translated. Switch languages in Settings.",
+  "notes": "1.1.29: Spanish translation long-tail: interpolated status lines, labels, nav and dialog text, and toasts across Vault, Toolbox, StockLane, modules and more are now translated.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.28/Sovereign-1.1.28-public.apk",
-  "versionCode": 60,
-  "versionName": "1.1.28"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.29/Sovereign-1.1.29-public.apk",
+  "versionCode": 61,
+  "versionName": "1.1.29"
 }
