@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.24: Full-system backup and restore. Snapshot every app with its data, plus internal storage, system settings and your home screen layout, to any folder or USB drive, then restore it on a new phone or ROM. Optional extras: Wi-Fi networks, text messages, app permissions and Magisk setup. With root, restores install silently with no per-app prompts.",
+  "notes": "1.1.25: Patch Boot Image now identifies any boot image you pick - it names the device, ROM and Android version, and warns you if the image is for a different phone before you flash it.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.24/Sovereign-1.1.24-public.apk",
-  "versionCode": 56,
-  "versionName": "1.1.24"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.25/Sovereign-1.1.25-public.apk",
+  "versionCode": 57,
+  "versionName": "1.1.25"
 }
