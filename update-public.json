@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.25: Patch Boot Image now identifies any boot image you pick - it names the device, ROM and Android version, and warns you if the image is for a different phone before you flash it.",
+  "notes": "1.1.26: Patch Boot Image now refuses to patch a boot image that is for the wrong device or isn't a valid boot image - the Patch button greys out with the reason, so you can't accidentally build a file that could brick your phone.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.25/Sovereign-1.1.25-public.apk",
-  "versionCode": 57,
-  "versionName": "1.1.25"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.26/Sovereign-1.1.26-public.apk",
+  "versionCode": 58,
+  "versionName": "1.1.26"
 }
