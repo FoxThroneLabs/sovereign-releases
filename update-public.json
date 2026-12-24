@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.34: No more squeezed or cut-off words in any language: long translations now wrap or shrink to fit. The rest of the app's English (egg hunt, Sage alerts, passkeys, Foxlink, store list and more) is translated into all 8 languages. New: Settings \u2192 Language \u2192 More languages translates the app into about 50 other languages right on your phone (one-time ~30 MB download). Store and module descriptions now show in your language too.",
+  "notes": "1.1.35: Fixed: Unroot now works. It restores your phone's original boot image from the copy Magisk keeps inside the rooted one, saves the rooted image first, and checks the write. Fixed: Switch slot no longer lets you switch to a slot that can't start. Sovereign now checks the other slot's system first and refuses if it's empty or was overwritten by a ROM install. New: Reddit link (r/FoxThroneLabs) on Home and Settings.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.34/Sovereign-1.1.34-public.apk",
-  "versionCode": 71,
-  "versionName": "1.1.34"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.35/Sovereign-1.1.35-public.apk",
+  "versionCode": 72,
+  "versionName": "1.1.35"
 }
