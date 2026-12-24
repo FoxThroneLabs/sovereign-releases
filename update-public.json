@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.35: Fixed: Unroot now works. It restores your phone's original boot image from the copy Magisk keeps inside the rooted one, saves the rooted image first, and checks the write. Fixed: Switch slot no longer lets you switch to a slot that can't start. Sovereign now checks the other slot's system first and refuses if it's empty or was overwritten by a ROM install. New: Reddit link (r/FoxThroneLabs) on Home and Settings.",
+  "notes": "1.1.36: New kernel root method (Sovereign manages KernelPatch; grants are manual for safety). Bootloop Guard now works with every engine: it tracks Magisk's safe mode and restores only what was on, and protects KernelSU/APatch with its own boot check. Kernel method text translated; root check names the kernel patch correctly.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.35/Sovereign-1.1.35-public.apk",
-  "versionCode": 72,
-  "versionName": "1.1.35"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.36/Sovereign-1.1.36-public.apk",
+  "versionCode": 73,
+  "versionName": "1.1.36"
 }
