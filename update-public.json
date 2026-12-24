@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.32: More root tools. Hide root from chosen apps, such as banking apps (Throne, Hide root from apps). Give an app root for 1 hour, 1 day or 1 week instead of forever (the timer in Throne's app list, or 1 hour on the root-request notification). New Root for ADB switch. Magisk modules now install with Magisk's own installer, so modules with install scripts work. Root Check now says SOVEREINED on Sovereign's own engine. Switching boot slots and patching the inactive slot to keep root after a system update now work.",
+  "notes": "1.1.33: Full app translation: every screen now available in English, Spanish, German, French, Portuguese (Brazil), Russian, Turkish and Indonesian, with consistent wording and local date formats.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.32/Sovereign-1.1.32-public.apk",
-  "versionCode": 69,
-  "versionName": "1.1.32"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.33/Sovereign-1.1.33-public.apk",
+  "versionCode": 70,
+  "versionName": "1.1.33"
 }
