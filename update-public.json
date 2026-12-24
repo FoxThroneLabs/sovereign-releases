@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.30: Spanish localization of home-screen status values: root state, SELinux, Zygisk, Foxlink/Spirit status, battery and quick-toggle labels now translate.",
+  "notes": "1.1.31: Other apps can get root now. Sovereign finishes setting up its root engine, so root apps like App Manager can find it. After updating, open Sovereign once and restart your phone. Then allow an app in Throne, or tap Grant on the new root-request notification. Root is now visible to apps, so if a banking app complains, add it to the DenyList.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.30/Sovereign-1.1.30-public.apk",
-  "versionCode": 62,
-  "versionName": "1.1.30"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.31/Sovereign-1.1.31-public.apk",
+  "versionCode": 66,
+  "versionName": "1.1.31"
 }
