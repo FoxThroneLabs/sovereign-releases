@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.38: New Files tool: a full file browser (copy, move, rename, zips, text viewer; root can open system areas and asks before changing them). Boot animation changer for rooted phones: pick any boot animation zip, preview and play it, or go back to stock, with no module. Systemless hosts: ad block without a module that works at once, no restart. Auto-Unroot for the Magisk engine: if the phone keeps failing to start after rooting, Sovereign takes root off so it boots again. ROM Hub now covers Evolution X and shows changelogs. Links now point at FoxThrone Labs.",
+  "notes": "1.1.39: New root tools: change the system font, block internet for any app (Wi-Fi, data or both), change the device name apps see, get alerts when your modules have updates, and run backups on a schedule while charging.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.38/Sovereign-1.1.38-public.apk",
-  "versionCode": 75,
-  "versionName": "1.1.38"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.39/Sovereign-1.1.39-public.apk",
+  "versionCode": 76,
+  "versionName": "1.1.39"
 }
