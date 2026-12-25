@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.36: New kernel root method (Sovereign manages KernelPatch; grants are manual for safety). Bootloop Guard now works with every engine: it tracks Magisk's safe mode and restores only what was on, and protects KernelSU/APatch with its own boot check. Kernel method text translated; root check names the kernel patch correctly.",
+  "notes": "1.1.37: Sovereign 1.1.37\n\n- Custom ROM detection: Sovereign now shows the ROM you actually run (for example AuroraOSP, crDroid, /e/OS), what it is based on, its version and maintainer, instead of calling it LineageOS or Stock.\n- Pixel ROM Hub: on a custom ROM it lists that ROM's official zips for your device, marks the one you are running, and verifies downloads by checksum. Google's stock builds are hidden there, since installing one would replace your ROM.\n- OTA Updates: custom ROM updates can be installed inside Sovereign (needs root and a ROM with an update feed). With the Magisk engine the updated slot is re-rooted before you restart.\n- Layout fixes so long version strings and zip names no longer break mid-word.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.36/Sovereign-1.1.36-public.apk",
-  "versionCode": 73,
-  "versionName": "1.1.36"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.37/Sovereign-1.1.37-public.apk",
+  "versionCode": 74,
+  "versionName": "1.1.37"
 }
