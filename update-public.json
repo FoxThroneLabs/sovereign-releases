@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.40: New: App Lock. Lock the apps you pick behind your fingerprint or screen lock, and choose when they lock again. Works without root; with root or Shizuku it turns on in one tap. Find it in the Tools tab.",
+  "notes": "1.1.41: New: Display tweaks in the Tweaks tab. Change the display size, screen resolution and refresh rate; after each change you get 15 seconds to keep it, or it goes back by itself. Sovereign now remembers where you left off: your tab and how far you scrolled in each one.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.40/Sovereign-1.1.40-public.apk",
-  "versionCode": 77,
-  "versionName": "1.1.40"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.41/Sovereign-1.1.41-public.apk",
+  "versionCode": 78,
+  "versionName": "1.1.41"
 }
