@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.43: New status bar options: show seconds on the clock, auto-hide it and pick an AM/PM style, plus a network speed meter, quick pull-down, a brightness slider and double-tap to sleep, all using your ROM's own choices. The Tools log viewer now reads the kernel log too (root), with a filter and a Copy button. When an app asks for root, a box now pops up over it with Grant, 1 hour or Deny. A new What's new card on Home lists everything in the update you have.",
+  "notes": "1.1.44: Holding the power button can now open the Foxgate instead of the phone's menu: turn it on in Throne under Foxgate power menu (needs root with Zygisk), and the phone's own menu still shows when the phone is locked.\nA new Phone's power menu card in Tweaks picks which items your ROM's power menu shows and turns Advanced restart on or off.\nThe root prompt now waits for your answer instead of refusing straight away, once you patch your boot image with this version.\nThe What's new card has a Got it button that hides it until the next update.\nThe Community card on Home shows live downloads, stars, patrons and contributors, and the version row shows your version next to the latest one.\nThe Foxgate shows Reboot to EDL and the Safe Mode Ward again.\nInstalling from the module store now shows the result on screen and refreshes your installed modules.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.43/Sovereign-1.1.43-public.apk",
-  "versionCode": 80,
-  "versionName": "1.1.43"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.44/Sovereign-1.1.44-public.apk",
+  "versionCode": 81,
+  "versionName": "1.1.44"
 }
