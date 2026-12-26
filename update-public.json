@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.47: The Foxgate ring layout (Vulpine Pink and Kitsune) now shows each button's name under it, so you can tell what every button does.\nThe egg hunt now also appears in the hunt banner on Home.",
+  "notes": "1.1.48: Every Foxgate design now has its own moving look: falling sakura blossoms for Kitsune, pink sparkles for Vulpine Pink, rising gold embers for Throne Room, smoke over glowing coals for Midnight Den, soft light rays for First Light and northern lights for Aurora.\nEach picture in the Designs tab now shows that design's own effect and layout.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.47/Sovereign-1.1.47-public.apk",
-  "versionCode": 84,
-  "versionName": "1.1.47"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.48/Sovereign-1.1.48-public.apk",
+  "versionCode": 91,
+  "versionName": "1.1.48"
 }
