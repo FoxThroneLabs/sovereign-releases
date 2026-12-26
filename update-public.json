@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.41: New: Display tweaks in the Tweaks tab. Change the display size, screen resolution and refresh rate; after each change you get 15 seconds to keep it, or it goes back by itself. Sovereign now remembers where you left off: your tab and how far you scrolled in each one.",
+  "notes": "1.1.42: New in the Tweaks tab: status bar tweaks (clock position, battery icon style and battery percentage, using your ROM's own choices, on LineageOS-based ROMs) and a quick settings tile editor (reorder, add and remove tiles, with a button to go back). Both work with root or Foxlink.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.41/Sovereign-1.1.41-public.apk",
-  "versionCode": 78,
-  "versionName": "1.1.41"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.42/Sovereign-1.1.42-public.apk",
+  "versionCode": 79,
+  "versionName": "1.1.42"
 }
