@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.45: Patch Boot Image now refuses an image made for another phone or another build, with no override, so a wrong file can't be made and flashed.\nThe Foxgate power menu now opens on the lock screen behind a Sovereign lock code you set in Throne, with fingerprint as an option and Emergency always available.\nA new Designs tab gives the Foxgate six colour designs, and Vulpine Pink and Kitsune use a ring layout with falling petals.\nThe Foxgate has a new Fox Teleport effect, and Download and EDL are now plain taps like the other buttons.\nThe Community card now shows live counts from Sovereign's current repositories.\nIf you use the Foxgate power menu, tap Update module in Throne and restart once to get the lock-screen version.",
+  "notes": "1.1.46: Patch Boot Image now also refuses an image that doesn't say which phone it's for, so an unknown file can't be patched and flashed by mistake.\nOn a rooted phone, such an image is still accepted when a hash check proves it's exactly this phone's own image, from either slot or the stock copy Magisk or the boot guard saved.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.45/Sovereign-1.1.45-public.apk",
-  "versionCode": 82,
-  "versionName": "1.1.45"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.46/Sovereign-1.1.46-public.apk",
+  "versionCode": 83,
+  "versionName": "1.1.46"
 }
