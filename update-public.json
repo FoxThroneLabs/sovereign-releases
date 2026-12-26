@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.46: Patch Boot Image now also refuses an image that doesn't say which phone it's for, so an unknown file can't be patched and flashed by mistake.\nOn a rooted phone, such an image is still accepted when a hash check proves it's exactly this phone's own image, from either slot or the stock copy Magisk or the boot guard saved.",
+  "notes": "1.1.47: The Foxgate ring layout (Vulpine Pink and Kitsune) now shows each button's name under it, so you can tell what every button does.\nThe egg hunt now also appears in the hunt banner on Home.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.46/Sovereign-1.1.46-public.apk",
-  "versionCode": 83,
-  "versionName": "1.1.46"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.47/Sovereign-1.1.47-public.apk",
+  "versionCode": 84,
+  "versionName": "1.1.47"
 }
