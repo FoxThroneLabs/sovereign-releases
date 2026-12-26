@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.39: New root tools: change the system font, block internet for any app (Wi-Fi, data or both), change the device name apps see, get alerts when your modules have updates, and run backups on a schedule while charging.",
+  "notes": "1.1.40: New: App Lock. Lock the apps you pick behind your fingerprint or screen lock, and choose when they lock again. Works without root; with root or Shizuku it turns on in one tap. Find it in the Tools tab.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.39/Sovereign-1.1.39-public.apk",
-  "versionCode": 76,
-  "versionName": "1.1.39"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.40/Sovereign-1.1.40-public.apk",
+  "versionCode": 77,
+  "versionName": "1.1.40"
 }
