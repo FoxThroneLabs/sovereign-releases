@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.48: Every Foxgate design now has its own moving look: falling sakura blossoms for Kitsune, pink sparkles for Vulpine Pink, rising gold embers for Throne Room, smoke over glowing coals for Midnight Den, soft light rays for First Light and northern lights for Aurora.\nEach picture in the Designs tab now shows that design's own effect and layout.",
+  "notes": "1.1.49: Fox Teleport is all new: Anon and Chloe rise in a storm of petals, cross as a ribbon of light and step out of a burning portal above your power menu. Spy Catcher is here: turn it on in Tools to block scam, phishing and malware sites in every app, with safe DNS (root or Foxlink) and a scam site list (root). You can now change your DNS in Settings: Quad9, Cloudflare, AdGuard, Google or your own, and it switches back by itself if your network doesn't work with it. Shared wallpapers now open in their own full-screen grid, and you can report one that doesn't belong. Home has a card to join the FoxThrone Discord. The switches on the Awakened style's Home now work in every language.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.48/Sovereign-1.1.48-public.apk",
-  "versionCode": 91,
-  "versionName": "1.1.48"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.49/Sovereign-1.1.49-public.apk",
+  "versionCode": 95,
+  "versionName": "1.1.49"
 }
