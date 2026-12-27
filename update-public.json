@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.49: Fox Teleport is all new: Anon and Chloe rise in a storm of petals, cross as a ribbon of light and step out of a burning portal above your power menu. Spy Catcher is here: turn it on in Tools to block scam, phishing and malware sites in every app, with safe DNS (root or Foxlink) and a scam site list (root). You can now change your DNS in Settings: Quad9, Cloudflare, AdGuard, Google or your own, and it switches back by itself if your network doesn't work with it. Shared wallpapers now open in their own full-screen grid, and you can report one that doesn't belong. Home has a card to join the FoxThrone Discord. The switches on the Awakened style's Home now work in every language.",
+  "notes": "1.1.50: Sovereign now follows your phone's language by itself, and new screens are translated right on your phone (one download of about 30 MB on Wi-Fi). The What's new card, Backup, the tab bar and every Home style are translated too, and long words no longer get cut off or squeezed away. The Safe Mode Ward in Foxgate now really starts Android's Safe Mode, and airplane mode goes back off afterwards. After Safe Mode, one tap in Throne turns your modules back on. Sage can now trade you one egg hunt clue a day, and once a month the Court tells you if a door is real or a decoy.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.49/Sovereign-1.1.49-public.apk",
-  "versionCode": 95,
-  "versionName": "1.1.49"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.50/Sovereign-1.1.50-public.apk",
+  "versionCode": 100,
+  "versionName": "1.1.50"
 }
