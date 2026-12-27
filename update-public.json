@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.50: Sovereign now follows your phone's language by itself, and new screens are translated right on your phone (one download of about 30 MB on Wi-Fi). The What's new card, Backup, the tab bar and every Home style are translated too, and long words no longer get cut off or squeezed away. The Safe Mode Ward in Foxgate now really starts Android's Safe Mode, and airplane mode goes back off afterwards. After Safe Mode, one tap in Throne turns your modules back on. Sage can now trade you one egg hunt clue a day, and once a month the Court tells you if a door is real or a decoy.",
+  "notes": "1.1.51: Charge animations: pick one of six in the Boost tab, and it shows your battery level when you plug in a locked phone. The charge alarm now notices by itself when you plug in. The Foxgate power menu module is updated for this: tap Update module in Throne and restart once. Edge Lighting lights up the edge of your screen when a notification arrives, in the color you pick. The Foxgate has 17 layouts to choose from in the Designs tab. Sage's chat is now full screen, with new chats and a list of your saved ones. The egg hunt has a leaderboard of top hunters, and your finds are only shared if you turn that on. Fixed: many root requests at once could freeze the phone. The old ROM Tweaks card is gone from Settings, because the Tweaks tab does all of that.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.50/Sovereign-1.1.50-public.apk",
-  "versionCode": 100,
-  "versionName": "1.1.50"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.51/Sovereign-1.1.51-public.apk",
+  "versionCode": 123,
+  "versionName": "1.1.51"
 }
