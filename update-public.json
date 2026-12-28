@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.52: Fox volume panel: your volume keys can show the fox in its portal, in your Foxgate design, with every volume and the ring, vibrate and silent buttons behind the three dots; turn it on in the Designs tab. The Foxgate power menu module is updated for this: tap Update module in Throne and restart once. Tracker & autostart blocker switches off the ad and tracking parts inside your apps and stops apps from starting themselves. Boot scripts run your own commands after each start, and pause by themselves if the phone keeps going down. Memory tuning lets you choose how big Android's compressed memory is and how early it is used. Rescue backup saves the parts of your phone that can't be downloaded again, such as the ones for IMEI and signal, in one zip you should keep private. These four tools need root and are in the Tweaks tab. Fixed: the internet blocker now also covers apps in a work profile. Fixed: module updates now get the same safety checks as new installs. Fixed: the charge animation now always uses the language you picked.",
+  "notes": "1.1.53: Ready-made boot scripts: five helpers you can switch on in the Boot scripts card in the Tweaks tab, all off until you choose them (root). Settings keeper puts animation speed, display size, refresh rate and private DNS back when an update resets them. App freezer freezes the apps you pick again after each start. Charge limiter stops charging at 80, 85 or 90% on phones that have a control for it, such as Pixels. Performance profile uses the processor and storage mode you pick after each start. Boot log saver keeps the logs of your last 5 starts, which helps to find out why a phone didn't start; look through a log before you share it, because it can show private things. One Run at start switch turns all boot scripts off at once, your own included. Fixed: the charge limit switch and slider now really stop charging on phones that have a control for it.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.52/Sovereign-1.1.52-public.apk",
-  "versionCode": 131,
-  "versionName": "1.1.52"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.53/Sovereign-1.1.53-public.apk",
+  "versionCode": 135,
+  "versionName": "1.1.53"
 }
