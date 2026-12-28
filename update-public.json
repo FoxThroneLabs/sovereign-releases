@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.51: Charge animations: pick one of six in the Boost tab, and it shows your battery level when you plug in a locked phone. The charge alarm now notices by itself when you plug in. The Foxgate power menu module is updated for this: tap Update module in Throne and restart once. Edge Lighting lights up the edge of your screen when a notification arrives, in the color you pick. The Foxgate has 17 layouts to choose from in the Designs tab. Sage's chat is now full screen, with new chats and a list of your saved ones. The egg hunt has a leaderboard of top hunters, and your finds are only shared if you turn that on. Fixed: many root requests at once could freeze the phone. The old ROM Tweaks card is gone from Settings, because the Tweaks tab does all of that.",
+  "notes": "1.1.52: Fox volume panel: your volume keys can show the fox in its portal, in your Foxgate design, with every volume and the ring, vibrate and silent buttons behind the three dots; turn it on in the Designs tab. The Foxgate power menu module is updated for this: tap Update module in Throne and restart once. Tracker & autostart blocker switches off the ad and tracking parts inside your apps and stops apps from starting themselves. Boot scripts run your own commands after each start, and pause by themselves if the phone keeps going down. Memory tuning lets you choose how big Android's compressed memory is and how early it is used. Rescue backup saves the parts of your phone that can't be downloaded again, such as the ones for IMEI and signal, in one zip you should keep private. These four tools need root and are in the Tweaks tab. Fixed: the internet blocker now also covers apps in a work profile. Fixed: module updates now get the same safety checks as new installs. Fixed: the charge animation now always uses the language you picked.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.51/Sovereign-1.1.51-public.apk",
-  "versionCode": 123,
-  "versionName": "1.1.51"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.52/Sovereign-1.1.52-public.apk",
+  "versionCode": 131,
+  "versionName": "1.1.52"
 }
