@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.54: Phone as a USB stick, in the Tweaks tab, lets a computer start from an ISO file on your phone, for example to install Linux (root). Who's Talking, in the Tweaks tab, shows which apps are online right now and which company is at the other end, with a button to block an app (root). Per-app settings, in the Tweaks tab, give an app its own refresh rate, brightness or screen rotation that goes back when you leave it (root, Shizuku or Foxlink). Type by USB, in the Password Vault in the Tools tab, types a saved login into a computer like a USB keyboard (root). Crash Catcher, in the Tweaks tab, shows which apps crash or freeze, how often and why (root). Wakelock blocker, in Wakelock Detective in the Boost tab, stops an app that keeps your phone awake from running in the background (root). The fox now sits in the middle of the rings in the Carousel Dial power menu.",
+  "notes": "1.1.55: What woke my phone, in the Boost tab, shows what turned your screen on and which apps woke your phone from sleep, with a button to block an app (root or Foxlink). Leftover cleaner, in the Spirit tab, replaces Corpse Finder: it finds folders left behind by apps you deleted, also on SD cards, and warns you when there are photos or documents inside (root or Foxlink). The Sovereign Roadmap, in the Tools tab, now has community votes for an app time machine, a USB guard and overclocking.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.54/Sovereign-1.1.54-public.apk",
-  "versionCode": 137,
-  "versionName": "1.1.54"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.55/Sovereign-1.1.55-public.apk",
+  "versionCode": 138,
+  "versionName": "1.1.55"
 }
