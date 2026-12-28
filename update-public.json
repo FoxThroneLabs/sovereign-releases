@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.53: Ready-made boot scripts: five helpers you can switch on in the Boot scripts card in the Tweaks tab, all off until you choose them (root). Settings keeper puts animation speed, display size, refresh rate and private DNS back when an update resets them. App freezer freezes the apps you pick again after each start. Charge limiter stops charging at 80, 85 or 90% on phones that have a control for it, such as Pixels. Performance profile uses the processor and storage mode you pick after each start. Boot log saver keeps the logs of your last 5 starts, which helps to find out why a phone didn't start; look through a log before you share it, because it can show private things. One Run at start switch turns all boot scripts off at once, your own included. Fixed: the charge limit switch and slider now really stop charging on phones that have a control for it.",
+  "notes": "1.1.54: Phone as a USB stick, in the Tweaks tab, lets a computer start from an ISO file on your phone, for example to install Linux (root). Who's Talking, in the Tweaks tab, shows which apps are online right now and which company is at the other end, with a button to block an app (root). Per-app settings, in the Tweaks tab, give an app its own refresh rate, brightness or screen rotation that goes back when you leave it (root, Shizuku or Foxlink). Type by USB, in the Password Vault in the Tools tab, types a saved login into a computer like a USB keyboard (root). Crash Catcher, in the Tweaks tab, shows which apps crash or freeze, how often and why (root). Wakelock blocker, in Wakelock Detective in the Boost tab, stops an app that keeps your phone awake from running in the background (root). The fox now sits in the middle of the rings in the Carousel Dial power menu.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.53/Sovereign-1.1.53-public.apk",
-  "versionCode": 135,
-  "versionName": "1.1.53"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.54/Sovereign-1.1.54-public.apk",
+  "versionCode": 137,
+  "versionName": "1.1.54"
 }
