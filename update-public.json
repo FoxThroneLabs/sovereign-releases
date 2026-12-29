@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.55: What woke my phone, in the Boost tab, shows what turned your screen on and which apps woke your phone from sleep, with a button to block an app (root or Foxlink). Leftover cleaner, in the Spirit tab, replaces Corpse Finder: it finds folders left behind by apps you deleted, also on SD cards, and warns you when there are photos or documents inside (root or Foxlink). The Sovereign Roadmap, in the Tools tab, now has community votes for an app time machine, a USB guard and overclocking.",
+  "notes": "1.1.56: Sage, your in-app assistant, now has a face: a moving fox at the top of the chat whose expression follows what you write. Sovereign no longer crashes when Android stops halfway through sending the list of your apps. Sage now uses Claude Opus 5.6 for people who add their own Claude key, because the older Claude model was switched off.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.55/Sovereign-1.1.55-public.apk",
-  "versionCode": 138,
-  "versionName": "1.1.55"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.56/Sovereign-1.1.56-public.apk",
+  "versionCode": 139,
+  "versionName": "1.1.56"
 }
