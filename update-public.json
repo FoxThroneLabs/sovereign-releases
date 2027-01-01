@@ -1,8 +1,8 @@
 {
   "channel": "public",
-  "notes": "1.1.56: Sage, your in-app assistant, now has a face: a moving fox at the top of the chat whose expression follows what you write. Sovereign no longer crashes when Android stops halfway through sending the list of your apps. Sage now uses Claude Opus 5.6 for people who add their own Claude key, because the older Claude model was switched off.",
+  "notes": "1.1.57: The new egg hunt is here: The Turning Year hides 15 new doors for January, and only one of them holds the real egg. The System UI module is updated: tap Update module in Throne and restart once, and from now on it is one module for everything Sovereign adds to System UI. On rooted phones, the Kitsune matched set gives your whole phone one red, pink and gold look, with a switch for each part. Sovereign Island, also for rooted phones, puts a dark pill around the front camera that shows the time, battery, charging, songs, downloads and timers. Root Doctor checks your root setup, says what is wrong in plain words and offers safe fixes. Root Profiles puts many apps on the same root settings at once and shows what is running as root right now. ROM Mover saves your root setup to one file, so you can put it back after you change ROMs; restoring is new, so keep your own backup too. Slow Boot Finder shows how long your phone took to start and what took the time. Button Remapper gives a long or double press of the volume buttons another job. ROM Hub now lists RisingOS builds too. The power menu card in Tweaks now also shows phones on stock Android the way to Sovereign's own power menu. The fox and the power menu button are now on Home in every look. Spelling, layout and leftover English words are fixed in the other languages.",
   "page": "https://github.com/FoxThroneLabs/sovereign-releases",
-  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.56/Sovereign-1.1.56-public.apk",
-  "versionCode": 139,
-  "versionName": "1.1.56"
+  "url": "https://github.com/FoxThroneLabs/sovereign-releases/releases/download/v1.1.57/Sovereign-1.1.57-public.apk",
+  "versionCode": 141,
+  "versionName": "1.1.57"
 }
